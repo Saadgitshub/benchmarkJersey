@@ -1,3 +1,4 @@
 # prometheus-config.yml
 lowercaseOutputName: true
-lowercaseOutputLabelNames: true
+rules:
+  - pattern: '.*'

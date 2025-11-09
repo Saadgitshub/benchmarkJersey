@@ -1,8 +1,8 @@
 # prometheus.yml
 global:
-  scrape_interval: 15s
+  scrape_interval: 5s
 
 scrape_configs:
-  - job_name: 'jvm'
+  - job_name: 'variant-a'
     static_configs:
-      - targets: ['host.docker.internal:9404']
+      - targets: ['variant-a:9000']
